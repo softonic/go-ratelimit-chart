@@ -1,0 +1,40 @@
+# Patterns to ignore when building packages.
+# Anything not listed here ends up in the public chart package.
+.DS_Store
+# Version control
+.git/
+.gitignore
+.gitattributes
+.github/
+# Backup and scratch files
+*.swp
+*.bak
+*.tmp
+*.orig
+*~
+# IDEs and agent tooling
+.project
+.idea/
+*.tmproj
+.vscode/
+.claude/
+CLAUDE.md
+# Build and publish helpers
+Makefile
+publish.sh
+/*.tgz
+# Credentials and local values
+.env
+.env.*
+*.pem
+*.key
+*.json.key
+*credentials*.json
+service-account*.json
+secrets.values.*
+secret.values.*
+.travis.yml
+CODEOWNERS
+# Scratch renders
+borrar.yaml
+salida.yaml
